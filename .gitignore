@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+examples/*/index.html
+examples/*/styles.css
+examples/*/manifest.json
